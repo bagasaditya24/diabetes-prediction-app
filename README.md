@@ -1,4 +1,6 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Puskesmas Jaka Kencana Banner" />
+</p>
 
 # 🩺 Sistem Deteksi Dini Risiko Diabetes
 **Implementasi Model Machine Learning (*Random Forest Classifier Pruned*) Berbasis Web Full-Stack**
