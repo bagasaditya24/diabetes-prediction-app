@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="Puskesmas Jaka Kencana Banner" width="100%" />
 </p>
 
-# ðŸ©º Sistem Deteksi Dini Risiko Diabetes
+#  Sistem Deteksi Dini Risiko Diabetes
 **Implementasi Model Machine Learning (*Random Forest Classifier Pruned*) Berbasis Web Full-Stack**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
