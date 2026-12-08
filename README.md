@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Puskesmas Jaka Kencana Banner" />
+﻿<p align="center">
+  <img src="./assets/banner.svg" alt="Puskesmas Jaka Kencana Banner" width="100%" />
 </p>
 
-# 🩺 Sistem Deteksi Dini Risiko Diabetes
+# ðŸ©º Sistem Deteksi Dini Risiko Diabetes
 **Implementasi Model Machine Learning (*Random Forest Classifier Pruned*) Berbasis Web Full-Stack**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -15,12 +15,12 @@
 
 ---
 
-## 📌 Deskripsi Proyek
-Aplikasi web ini merupakan tahap *deployment* (Tugas Besar Part 3 — Mata Kuliah Machine Learning) untuk melakukan prediksi dini risiko penyakit diabetes berdasarkan 8 parameter klinis pasien. Sistem mengintegrasikan model **Random Forest Classifier (Pruned)** yang telah divalidasi dan mencapai kondisi **Goodfit** ke dalam arsitektur *client-server* modern menggunakan **FastAPI** sebagai *backend* dan **Vue.js + Tailwind CSS** sebagai *frontend*.
+## ðŸ“Œ Deskripsi Proyek
+Aplikasi web ini merupakan tahap *deployment* (Tugas Besar Part 3 â€” Mata Kuliah Machine Learning) untuk melakukan prediksi dini risiko penyakit diabetes berdasarkan 8 parameter klinis pasien. Sistem mengintegrasikan model **Random Forest Classifier (Pruned)** yang telah divalidasi dan mencapai kondisi **Goodfit** ke dalam arsitektur *client-server* modern menggunakan **FastAPI** sebagai *backend* dan **Vue.js + Tailwind CSS** sebagai *frontend*.
 
 ---
 
-## ✨ Fitur Utama
+## âœ¨ Fitur Utama
 * **Prediksi Real-Time:** Mengklasifikasikan kondisi pasien menjadi **Berisiko Diabetes** atau **Normal / Tidak Berisiko** beserta persentase probabilitasnya.
 * **Feature Engineering Otomatis di Backend:** Menghitung indikator klinis tambahan (`High_Glucose`, `Obese_BMI`, dan `Glucose_per_Age`) serta melakukan *scaling* fitur secara otomatis sebelum diproses oleh model.
 * **Simulasi Data Cepat (*Quick Sample*):** Dilengkapi tombol **Contoh Normal** dan **Contoh Berisiko** pada antarmuka web untuk mempermudah pengujian model secara instan.
@@ -28,7 +28,7 @@ Aplikasi web ini merupakan tahap *deployment* (Tugas Besar Part 3 — Mata Kulia
 
 ---
 
-## 🧠 Spesifikasi Model Machine Learning
+## ðŸ§  Spesifikasi Model Machine Learning
 | Komponen | Keterangan |
 | :--- | :--- |
 | **Algoritma Utama** | Random Forest Classifier (*Pre-Pruning* & *Post-Pruning* `ccp_alpha`) |
@@ -39,29 +39,29 @@ Aplikasi web ini merupakan tahap *deployment* (Tugas Besar Part 3 — Mata Kulia
 
 ---
 
-## 📂 Struktur Direktori
+## ðŸ“‚ Struktur Direktori
 ```text
 diabetes-prediction-app/
-├── backend/
-│   ├── diabetes_model.pkl     # Model Random Forest Classifier (Pruned) terlatih
-│   ├── scaler.pkl             # Objek StandardScaler dari tahap preprocessing
-│   ├── main.py                # REST API FastAPI & logika inferensi prediksi
-│   └── requirements.txt       # Daftar dependensi Python
-├── frontend/
-│   ├── src/
-│   │   ├── App.vue            # Komponen utama UI form & hasil analisis model
-│   │   ├── main.js            # Entry point aplikasi Vue
-│   │   └── style.css          # Konfigurasi Tailwind CSS
-│   ├── index.html
-│   ├── package.json
-│   └── vite.config.js
-├── .gitignore
-└── README.md
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ diabetes_model.pkl     # Model Random Forest Classifier (Pruned) terlatih
+â”‚   â”œâ”€â”€ scaler.pkl             # Objek StandardScaler dari tahap preprocessing
+â”‚   â”œâ”€â”€ main.py                # REST API FastAPI & logika inferensi prediksi
+â”‚   â””â”€â”€ requirements.txt       # Daftar dependensi Python
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ App.vue            # Komponen utama UI form & hasil analisis model
+â”‚   â”‚   â”œâ”€â”€ main.js            # Entry point aplikasi Vue
+â”‚   â”‚   â””â”€â”€ style.css          # Konfigurasi Tailwind CSS
+â”‚   â”œâ”€â”€ index.html
+â”‚   â”œâ”€â”€ package.json
+â”‚   â””â”€â”€ vite.config.js
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 ---
 
-## 🚀 Panduan Menjalankan Aplikasi Secara Lokal
+## ðŸš€ Panduan Menjalankan Aplikasi Secara Lokal
 
 ### 1. Clone Repository
 ```bash
@@ -89,7 +89,7 @@ Buka browser dan akses alamat **`http://localhost:5173`**.
 
 ---
 
-## 🔌 Dokumentasi Singkat API (`POST /predict`)
+## ðŸ”Œ Dokumentasi Singkat API (`POST /predict`)
 
 **Contoh Request Body (JSON):**
 ```json
@@ -120,9 +120,9 @@ Buka browser dan akses alamat **`http://localhost:5173`**.
 
 ---
 
-## 👨‍💻 Pengembang
+## ðŸ‘¨â€ðŸ’» Pengembang
 * **Nama:** Bagas Aditya
 * **NPM:** 202343501625
-* **Kelas:** R7U — Teknik Informatika, Universitas Indraprasta PGRI (UNINDRA)
+* **Kelas:** R7U â€” Teknik Informatika, Universitas Indraprasta PGRI (UNINDRA)
 
 > **Catatan:** Aplikasi ini dibuat untuk keperluan akademik dan skrining awal berbasis Machine Learning, bukan sebagai pengganti diagnosis medis profesional.

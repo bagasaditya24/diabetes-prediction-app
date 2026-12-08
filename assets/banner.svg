@@ -1,0 +1,221 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="360"
+     viewBox="0 0 1200 360"
+     fill="none">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#092D27"/>
+      <stop offset="0.55" stop-color="#10483C"/>
+      <stop offset="1" stop-color="#087F68"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6EE7B7"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".025"/>
+    </linearGradient>
+
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="35"/>
+    </filter>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="0" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+
+  <!-- Ambient glow -->
+  <circle cx="1050" cy="90" r="150" fill="#2DD4BF" opacity=".13" filter="url(#blur)"/>
+  <circle cx="180" cy="350" r="120" fill="#34D399" opacity=".10" filter="url(#blur)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1080" cy="180" r="190" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <circle cx="1080" cy="180" r="150" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <circle cx="1080" cy="180" r="110" stroke="#FFFFFF" stroke-opacity=".07"/>
+
+  <!-- Left content -->
+  <g transform="translate(76 65)">
+
+    <!-- Logo -->
+    <rect width="48" height="48" rx="15" fill="url(#accent)"/>
+    <path d="M24 10V38M10 24H38"
+          stroke="#064E3B"
+          stroke-width="5"
+          stroke-linecap="round"/>
+
+    <!-- Label -->
+    <text x="64" y="19"
+          fill="#A7F3D0"
+          font-family="Arial, sans-serif"
+          font-size="11"
+          font-weight="700"
+          letter-spacing="3">
+      HEALTHCARE PLATFORM
+    </text>
+
+    <text x="64" y="37"
+          fill="#D1FAE5"
+          font-family="Arial, sans-serif"
+          font-size="9"
+          letter-spacing="1.5">
+      COMMUNITY HEALTH CENTER
+    </text>
+
+    <!-- Main title -->
+    <text x="0" y="125"
+          fill="#FFFFFF"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="43"
+          font-weight="800"
+          letter-spacing="-1.8">
+      PUSKESMAS
+    </text>
+
+    <text x="0" y="175"
+          fill="#6EE7B7"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="49"
+          font-weight="800"
+          letter-spacing="-1.8">
+      JAKA KENCANA
+    </text>
+
+    <!-- Description -->
+    <text x="2" y="207"
+          fill="#D1FAE5"
+          font-family="Arial, sans-serif"
+          font-size="14"
+          opacity=".85">
+      Sistem Deteksi Dini Risiko Diabetes
+    </text>
+
+    <!-- Bottom tags -->
+    <g transform="translate(0 240)">
+      <rect width="115" height="30" rx="15"
+            fill="#FFFFFF" fill-opacity=".10"
+            stroke="#FFFFFF" stroke-opacity=".15"/>
+      <circle cx="16" cy="15" r="4" fill="#6EE7B7"/>
+      <text x="28" y="19"
+            fill="#FFFFFF"
+            font-family="Arial, sans-serif"
+            font-size="10"
+            font-weight="600">
+        HEALTH TECH
+      </text>
+
+      <rect x="125" width="126" height="30" rx="15"
+            fill="#FFFFFF" fill-opacity=".10"
+            stroke="#FFFFFF" stroke-opacity=".15"/>
+      <text x="143" y="19"
+            fill="#FFFFFF"
+            font-family="Arial, sans-serif"
+            font-size="10"
+            font-weight="600">
+        MACHINE LEARNING
+      </text>
+
+      <rect x="261" width="83" height="30" rx="15"
+            fill="#FFFFFF" fill-opacity=".10"
+            stroke="#FFFFFF" stroke-opacity=".15"/>
+      <text x="279" y="19"
+            fill="#FFFFFF"
+            font-family="Arial, sans-serif"
+            font-size="10"
+            font-weight="600">
+        FAST API
+      </text>
+    </g>
+  </g>
+
+  <!-- Right medical illustration -->
+  <g transform="translate(850 65)">
+
+    <!-- Outer glass card -->
+    <rect x="35" y="0" width="235" height="235" rx="38"
+          fill="url(#glass)"
+          stroke="#FFFFFF"
+          stroke-opacity=".16"/>
+
+    <!-- Inner circle -->
+    <circle cx="152" cy="116" r="82"
+            fill="#FFFFFF" fill-opacity=".055"
+            stroke="#A7F3D0" stroke-opacity=".3"
+            stroke-width="1.5"/>
+
+    <circle cx="152" cy="116" r="65"
+            stroke="#FFFFFF"
+            stroke-opacity=".12"
+            stroke-dasharray="4 8"/>
+
+    <!-- Medical cross -->
+    <rect x="121" y="65" width="62" height="102" rx="17"
+          fill="url(#accent)"/>
+    <rect x="101" y="85" width="102" height="62" rx="17"
+          fill="url(#accent)"/>
+
+    <path d="M152 99V133M135 116H169"
+          stroke="#064E3B"
+          stroke-width="10"
+          stroke-linecap="round"/>
+
+    <!-- Heartbeat line -->
+    <path d="M3 205H57L75 188L91 220L110 172L128 205H155"
+          stroke="#6EE7B7"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          opacity=".9"/>
+
+    <!-- Floating medical elements -->
+    <circle cx="30" cy="45" r="7" fill="#6EE7B7"/>
+    <circle cx="278" cy="65" r="5" fill="#FFFFFF" opacity=".6"/>
+    <circle cx="257" cy="205" r="8" fill="#2DD4BF" opacity=".8"/>
+
+    <rect x="0" y="112" width="35" height="35" rx="11"
+          fill="#FFFFFF" fill-opacity=".12"
+          stroke="#FFFFFF" stroke-opacity=".2"/>
+
+    <path d="M17.5 120V139M8 129.5H27"
+          stroke="#A7F3D0"
+          stroke-width="3"
+          stroke-linecap="round"/>
+
+    <!-- Small health card -->
+    <rect x="205" y="220" width="65" height="45" rx="12"
+          fill="#FFFFFF" fill-opacity=".12"
+          stroke="#FFFFFF" stroke-opacity=".18"/>
+
+    <path d="M217 243H228L233 233L240 250L247 239H258"
+          stroke="#6EE7B7"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </g>
+
+  <!-- Bottom decoration -->
+  <path d="M0 330C250 300 400 370 650 337C900 304 1050 320 1200 290"
+        stroke="#6EE7B7"
+        stroke-opacity=".16"
+        stroke-width="2"/>
+
+  <text x="1120" y="342"
+        text-anchor="end"
+        fill="#D1FAE5"
+        font-family="Arial, sans-serif"
+        font-size="9"
+        letter-spacing="2"
+        opacity=".65">
+    DIGITAL HEALTHCARE
+  </text>
+
+</svg>
