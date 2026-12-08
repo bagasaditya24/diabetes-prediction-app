@@ -126,3 +126,4 @@ Buka browser dan akses alamat **`http://localhost:5173`**.
 * **Kelas:** R7U â€” Teknik Informatika, Universitas Indraprasta PGRI (UNINDRA)
 
 > **Catatan:** Aplikasi ini dibuat untuk keperluan akademik dan skrining awal berbasis Machine Learning, bukan sebagai pengganti diagnosis medis profesional.
+
