@@ -1,97 +1,185 @@
-﻿<p align="center">
+﻿
+<p align="center">
   <img src="./assets/banner.svg" alt="Puskesmas Jaka Kencana Banner" width="100%" />
 </p>
 
-#  Sistem Deteksi Dini Risiko Diabetes
-**Implementasi Model Machine Learning (*Random Forest Classifier Pruned*) Berbasis Web Full-Stack**
+<h1 align="center">Sistem Deteksi Dini Risiko Diabetes</h1>
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+<p align="center">
+  <strong>Machine Learning Deployment — Random Forest Classifier (Pruned)</strong>
+  <br />
+  Sistem prediksi risiko diabetes berbasis web dengan integrasi FastAPI dan Vue.js 3.
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Vue.js-3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+</p>
 
----
-
-## ðŸ“Œ Deskripsi Proyek
-Aplikasi web ini merupakan tahap *deployment* (Tugas Besar Part 3 â€” Mata Kuliah Machine Learning) untuk melakukan prediksi dini risiko penyakit diabetes berdasarkan 8 parameter klinis pasien. Sistem mengintegrasikan model **Random Forest Classifier (Pruned)** yang telah divalidasi dan mencapai kondisi **Goodfit** ke dalam arsitektur *client-server* modern menggunakan **FastAPI** sebagai *backend* dan **Vue.js + Tailwind CSS** sebagai *frontend*.
-
----
-
-## âœ¨ Fitur Utama
-* **Prediksi Real-Time:** Mengklasifikasikan kondisi pasien menjadi **Berisiko Diabetes** atau **Normal / Tidak Berisiko** beserta persentase probabilitasnya.
-* **Feature Engineering Otomatis di Backend:** Menghitung indikator klinis tambahan (`High_Glucose`, `Obese_BMI`, dan `Glucose_per_Age`) serta melakukan *scaling* fitur secara otomatis sebelum diproses oleh model.
-* **Simulasi Data Cepat (*Quick Sample*):** Dilengkapi tombol **Contoh Normal** dan **Contoh Berisiko** pada antarmuka web untuk mempermudah pengujian model secara instan.
-* **Antarmuka Responsif:** Tampilan bersih dan ramah pengguna berbasis Vue.js 3 dan Tailwind CSS.
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Healthcare-10B981?style=flat-square" alt="Healthcare" />
+  <img src="https://img.shields.io/badge/Model-Random%20Forest-0F766E?style=flat-square" alt="Random Forest" />
+  <img src="https://img.shields.io/badge/Status-Academic%20Project-64748B?style=flat-square" alt="Academic Project" />
+</p>
 
 ---
 
-## ðŸ§  Spesifikasi Model Machine Learning
+## 📌 Tentang Proyek
+
+**Sistem Deteksi Dini Risiko Diabetes** merupakan aplikasi berbasis web yang dikembangkan sebagai tahap deployment (Tugas Besar Part 3 — Mata Kuliah Machine Learning).
+
+Aplikasi ini bertujuan untuk melakukan prediksi dini risiko penyakit diabetes berdasarkan **8 parameter klinis pasien** menggunakan algoritma **Random Forest Classifier (Pruned)**.
+
+Model Machine Learning yang telah melalui proses preprocessing dan evaluasi diintegrasikan ke dalam arsitektur client-server modern dengan teknologi:
+
+- **Backend:** FastAPI sebagai REST API untuk menjalankan proses inferensi model.
+- **Frontend:** Vue.js 3 sebagai framework antarmuka pengguna.
+- **Styling:** Tailwind CSS untuk membangun tampilan responsif dan modern.
+- **Machine Learning:** Scikit-Learn untuk pengembangan dan implementasi model prediksi.
+
+---
+
+## ✨ Fitur Utama
+
+| Fitur | Deskripsi |
+|---|---|
+| 🔍 Prediksi Real-Time | Mengklasifikasikan hasil menjadi Berisiko Diabetes atau Normal / Tidak Berisiko beserta probabilitasnya. |
+| 🧠 Feature Engineering | Menghitung indikator klinis tambahan seperti `High_Glucose`, `Obese_BMI`, dan `Glucose_per_Age` secara otomatis di backend. |
+| ⚡ Quick Sample | Menyediakan data simulasi Contoh Normal dan Contoh Berisiko untuk pengujian model secara instan. |
+| 📊 Analisis Klinis | Menampilkan indikator glukosa tinggi dan kategori obesitas berdasarkan BMI. |
+| 📱 Responsive Interface | Antarmuka modern berbasis Vue.js 3 dan Tailwind CSS yang dapat digunakan pada berbagai ukuran layar. |
+
+---
+
+## 🧠 Spesifikasi Model Machine Learning
+
+Model utama yang digunakan dalam aplikasi ini adalah Random Forest Classifier dengan pendekatan pruning untuk mengoptimalkan kompleksitas model.
+
 | Komponen | Keterangan |
-| :--- | :--- |
-| **Algoritma Utama** | Random Forest Classifier (*Pre-Pruning* & *Post-Pruning* `ccp_alpha`) |
-| **Status Evaluasi** | **Goodfit** (*Train-Test Accuracy Gap* $\le$ 5%, *Test Accuracy* > 80%) |
-| **Preprocessing** | Median Imputation, IQR Outlier Handling, & `StandardScaler` |
-| **Fitur Input (8 Utama + 3 Klinis)** | `Pregnancies`, `Glucose`, `BloodPressure`, `SkinThickness`, `Insulin`, `BMI`, `DiabetesPedigreeFunction`, `Age`, `High_Glucose`, `Obese_BMI`, `Glucose_per_Age` |
-| **Artefak Model Tersimpan** | `backend/diabetes_model.pkl` & `backend/scaler.pkl` |
+|---|---|
+| Algoritma | Random Forest Classifier |
+| Optimasi Model | Pre-Pruning dan Post-Pruning (`ccp_alpha`) |
+| Status Evaluasi | Goodfit |
+| Kriteria Evaluasi | Train-Test Accuracy Gap ≤ 5% dan Test Accuracy > 80% |
+| Preprocessing | Median Imputation, IQR Outlier Handling, dan StandardScaler |
+| Jumlah Fitur | 8 fitur utama + 3 fitur klinis tambahan |
+| Artefak Model | `diabetes_model.pkl` dan `scaler.pkl` |
+
+### Parameter Input Model
+
+**8 Fitur Utama:**
+
+1. `Pregnancies`
+2. `Glucose`
+3. `BloodPressure`
+4. `SkinThickness`
+5. `Insulin`
+6. `BMI`
+7. `DiabetesPedigreeFunction`
+8. `Age`
+
+**3 Fitur Klinis Tambahan:**
+
+1. `High_Glucose`
+2. `Obese_BMI`
+3. `Glucose_per_Age`
 
 ---
 
-## ðŸ“‚ Struktur Direktori
+## 📂 Struktur Direktori
+
 ```text
 diabetes-prediction-app/
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ diabetes_model.pkl     # Model Random Forest Classifier (Pruned) terlatih
-â”‚   â”œâ”€â”€ scaler.pkl             # Objek StandardScaler dari tahap preprocessing
-â”‚   â”œâ”€â”€ main.py                # REST API FastAPI & logika inferensi prediksi
-â”‚   â””â”€â”€ requirements.txt       # Daftar dependensi Python
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ App.vue            # Komponen utama UI form & hasil analisis model
-â”‚   â”‚   â”œâ”€â”€ main.js            # Entry point aplikasi Vue
-â”‚   â”‚   â””â”€â”€ style.css          # Konfigurasi Tailwind CSS
-â”‚   â”œâ”€â”€ index.html
-â”‚   â”œâ”€â”€ package.json
-â”‚   â””â”€â”€ vite.config.js
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+│
+├── backend/
+│   ├── diabetes_model.pkl
+│   ├── scaler.pkl
+│   ├── main.py
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.vue
+│   │   ├── main.js
+│   │   └── style.css
+│   │
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── assets/
+│   └── banner.svg
+│
+├── .gitignore
+└── README.md
 ```
 
 ---
 
-## ðŸš€ Panduan Menjalankan Aplikasi Secara Lokal
+## 🚀 Instalasi dan Menjalankan Aplikasi
+
+Ikuti langkah berikut untuk menjalankan aplikasi secara lokal.
 
 ### 1. Clone Repository
+
 ```bash
-git clone [https://github.com/bagasaditya24/diabetes-prediction-app.git](https://github.com/bagasaditya24/diabetes-prediction-app.git)
+git clone https://github.com/bagasaditya24/diabetes-prediction-app.git
+
 cd diabetes-prediction-app
 ```
 
-### 2. Jalankan Backend API (FastAPI)
-Buka terminal pertama dan masuk ke direktori `backend`:
+### 2. Menjalankan Backend (FastAPI)
+
+Buka terminal pertama:
+
 ```bash
 cd backend
+
 pip install -r requirements.txt
+
 uvicorn main:app --reload --port 8000
 ```
-Server API akan berjalan di `http://127.0.0.1:8000` (dokumentasi interaktif Swagger tersedia di `http://127.0.0.1:8000/docs`).
 
-### 3. Jalankan Frontend Web (Vue.js)
-Buka terminal kedua dan masuk ke direktori `frontend`:
+Backend API akan berjalan pada:
+
+- API: http://127.0.0.1:8000
+- Swagger Documentation: http://127.0.0.1:8000/docs
+
+### 3. Menjalankan Frontend (Vue.js 3)
+
+Buka terminal kedua:
+
 ```bash
 cd frontend
+
 npm install
+
 npm run dev
 ```
-Buka browser dan akses alamat **`http://localhost:5173`**.
+
+Buka browser dan akses:
+
+http://localhost:5173
 
 ---
 
-## ðŸ”Œ Dokumentasi Singkat API (`POST /predict`)
+## 🔌 Dokumentasi API
 
-**Contoh Request Body (JSON):**
+Aplikasi menyediakan endpoint untuk melakukan prediksi risiko diabetes.
+
+### Endpoint
+
+| Method | Endpoint | Deskripsi |
+|---|---|---|
+| POST | `/predict` | Melakukan prediksi risiko diabetes berdasarkan parameter klinis pasien. |
+
+### Request Body
+
+Contoh data yang dikirimkan ke API:
+
 ```json
 {
   "pregnancies": 4,
@@ -105,7 +193,10 @@ Buka browser dan akses alamat **`http://localhost:5173`**.
 }
 ```
 
-**Contoh Response (JSON):**
+### Response
+
+Contoh hasil respons dari API:
+
 ```json
 {
   "prediction": 1,
@@ -118,12 +209,46 @@ Buka browser dan akses alamat **`http://localhost:5173`**.
 }
 ```
 
+**Keterangan:**
+
+| Parameter | Keterangan |
+|---|---|
+| `prediction` | Hasil klasifikasi model (1 = Berisiko, 0 = Normal). |
+| `label` | Label hasil prediksi. |
+| `probability` | Persentase probabilitas hasil prediksi dari model. |
+| `high_glucose` | Indikator glukosa tinggi. |
+| `obese_bmi` | Indikator kategori obesitas berdasarkan BMI. |
+
 ---
 
-## ðŸ‘¨â€ðŸ’» Pengembang
-* **Nama:** Bagas Aditya
-* **NPM:** 202343501625
-* **Kelas:** R7U â€” Teknik Informatika, Universitas Indraprasta PGRI (UNINDRA)
+## 👨‍💻 Pengembang
 
-> **Catatan:** Aplikasi ini dibuat untuk keperluan akademik dan skrining awal berbasis Machine Learning, bukan sebagai pengganti diagnosis medis profesional.
+<p align="center">
+  <strong>Bagas Aditya</strong>
+  <br />
+  Teknik Informatika — Universitas Indraprasta PGRI (UNINDRA)
+  <br />
+  Kelas R7U
+  <br />
+  NPM: 202343501625
+</p>
 
+<p align="center">
+  <a href="https://github.com/bagasaditya24">
+    <img src="https://img.shields.io/badge/GitHub-Bagas%20Aditya-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>🏥 Puskesmas Jaka Kencana</strong>
+  <br />
+  <sub>Digital Healthcare • Machine Learning • Early Risk Detection</sub>
+</p>
+
+<p align="center">
+  <sub>
+    Catatan: Aplikasi ini dikembangkan untuk keperluan akademik dan skrining awal berbasis Machine Learning. Hasil prediksi bukan merupakan diagnosis medis dan tidak menggantikan pemeriksaan maupun konsultasi dengan tenaga medis profesional.
+  </sub>
+</p>
